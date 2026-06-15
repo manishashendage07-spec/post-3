@@ -1,0 +1,19 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <app-post-form
+            (getupdatedobj)="onUpdate($event)"
+            [geteditposts]="geteditdata"
+            (emitnewpost)="onaddpost($event)"
+            ></app-post-form>
+
+            <app-post-card
+            (getremoveid)="onRemovepost($event)"
+            (geteditobj)="oneditpost($event)"
+            [getposts]="PostArr"
+            ></app-post-card>
+
+
+        </div>
+    </div>
+</div>
